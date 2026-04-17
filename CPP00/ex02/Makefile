@@ -1,6 +1,6 @@
 NAME		= account
 CXX		= c++
-CXXFLAGS	= -Wall -Wextra -Werror -std=c++11
+CXXFLAGS	= -Wall -Wextra -Werror -std=c++98
 SRCS		= tests.cpp Account.cpp
 OBJS		= $(SRCS:.cpp=.o)
 
